@@ -1,6 +1,6 @@
-# ElavatesLabs-Network-Reconnaissance
+# Network-Reconnaissance
 # 🛡️ Local Subnet Discovery & Network Exposure Analysis
-> **Assignment:** Task 1 - Network Port Scanning | Elevate Labs Cybersecurity Internship
+> * Network Port Scanning 
 
 ---
 
